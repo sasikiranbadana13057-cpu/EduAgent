@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduAgent AI - World-Class Multi-Agent Learning Platform</title>
+  
+  <!-- Modern Font (Outfit & Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Premium Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Styling -->
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body class="dark-theme">
+  <!-- Glowing Background Orbs -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="glow-orb orb-3"></div>
+
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <div class="brand-name">
+          <span>EduAgent</span>
+          <span class="brand-sub">AI PLATFORM</span>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <button class="nav-item active" id="btn-dashboard">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" id="btn-tutor">
+          <i class="fa-solid fa-brain"></i>
+          <span>AI Tutor Agent</span>
+        </button>
+        <button class="nav-item" id="btn-sandbox">
+          <i class="fa-solid fa-box-archive"></i>
+          <span>RAG Sandbox</span>
+        </button>
+        <button class="nav-item" id="btn-peer">
+          <i class="fa-solid fa-users"></i>
+          <span>Peer Hub</span>
+        </button>
+        <button class="nav-item" id="btn-visualizer">
+          <i class="fa-solid fa-diagram-project"></i>
+          <span>Agent Visualizer</span>
+        </button>
+      </nav>
+
+      <!-- Profile Selector -->
+      <div class="profile-section">
+        <label for="role-selector" class="profile-label">Current Role</label>
+        <div class="custom-select-wrapper">
+          <select id="role-selector" class="role-selector">
+            <option value="student" selected>🎓 Student Mode</option>
+            <option value="teacher">👨‍🏫 Teacher Mode</option>
+            <option value="parent">👪 Parent Mode</option>
+          </select>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Area -->
+    <main class="main-content">
+      <!-- Top Action Bar (Accessibility & Profile Info) -->
+      <header class="top-bar">
+        <div class="page-title">
+          <h1 id="current-view-title">Dashboard Summary</h1>
+        </div>
+
+        <div class="top-bar-actions">
+          <!-- Accessibility Widget -->
+          <div class="accessibility-widget card-glass">
+            <button class="action-btn" id="toggle-dyslexia" title="Toggle Dyslexic Font">
+              <i class="fa-solid fa-font"></i>
+            </button>
+            <button class="action-btn" id="toggle-contrast" title="Toggle High Contrast">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+            <div class="speed-control" title="Text-to-Speech Speed">
+              <i class="fa-solid fa-gauge-high"></i>
+              <select id="speech-speed" class="speed-select">
+                <option value="0.75">0.75x</option>
+                <option value="1.0" selected>1.0x</option>
+                <option value="1.25">1.25x</option>
+                <option value="1.5">1.5x</option>
+                <option value="2.0">2.0x</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Gamified XP Badge -->
+          <div class="xp-badge-container card-glass">
+            <div class="xp-streak">
+              <i class="fa-solid fa-fire text-amber"></i>
+              <span id="header-streak">3 Days</span>
+            </div>
+            <div class="xp-progress-bar-container">
+              <div class="xp-progress-bar" id="header-xp-bar" style="width: 65%;"></div>
+            </div>
+            <div class="xp-numeric">
+              <span id="header-xp">1,240</span> <span class="xp-label">XP</span>
+            </div>
+          </div>
+
+          <!-- Network Offline Indicator -->
+          <div class="network-badge online" id="network-status">
+            <i class="fa-solid fa-wifi"></i>
+            <span id="network-text">Online</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Dynamic View Injection Area -->
+      <section class="view-viewport" id="view-viewport">
+        <!-- View scripts inject modules here -->
+        <div class="loading-container">
+          <div class="spinner"></div>
+          <p>Bootstrapping EduAgent AI platform...</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Main JavaScript App Entry -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
